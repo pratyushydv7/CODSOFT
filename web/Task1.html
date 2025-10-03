@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background: #333;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #ccc;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .about img {
+      width: 150px;
+      border-radius: 50%;
+      display: block;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .skills ul, .projects ul {
+      list-style: none;
+      padding: 0;
+      text-align: center;
+    }
+    .skills ul :hover {
+        background-color: beige;
+    } 
+
+    .skills li, .projects li {
+      background: #fff;
+      margin: 10px;
+      padding: 15px;
+      border-radius: 8px;
+      display: inline-block;
+      width: 200px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .projects img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .resume, .contact {
+      text-align: center;
+    }
+
+    .resume a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #333;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #333;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <h1>Pratyush Kumar</h1>
+    <p>Web Developer | Designer | Programmer</p>
+  </header>
+
+  <!-- About Section -->
+  <section class="about">
+    <h2>About Me</h2>
+    <img src="./photo.png" alt="Your Photo">
+    <p>Hello! I'm a passionate developer skilled in web design, frontend development, and problem-solving. I love creating clean, responsive, and user-friendly websites.</p>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML & CSS</li>
+      <li>JavaScript</li>
+      <li>Python</li>
+      <li>Cloud Computing</li>
+    </ul>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li>
+        <img src="./iop.jpeg" alt="Project 1">
+        <h3>Project One</h3>
+        <p>A responsive landing page built with HTML, CSS, and JavaScript.</p>
+      </li>
+      <li>
+        <img src="./weathwer.png" alt="Project 2">
+        <h3>Project Two</h3>
+        <p>Weather app using APIs to fetch real-time weather data.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Resume Section -->
+  <section class="resume">
+    <h2>Resume</h2>
+    <p>You can download my resume below:</p>
+    <a href="resume.pdf" download>Download Resume</a>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact">
+    <h2>Contact Me</h2>
+    <p>Email: pratyush776@gamil.com</p>
+    <p>Phone: +91 9876543210</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Pratyush Kumar. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
